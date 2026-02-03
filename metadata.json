@@ -1,0 +1,5 @@
+{
+  "name": "Parallax Project Gallery",
+  "description": "A high-end portfolio showcase with stacked parallax cards, smooth scrolling, and depth animations using Framer Motion.",
+  "requestFramePermissions": []
+}
