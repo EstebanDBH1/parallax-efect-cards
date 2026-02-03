@@ -19,7 +19,7 @@ export default function App() {
         {/* Header / Nav */}
         <nav className="fixed top-0 left-0 w-full px-8 md:px-12 py-8 flex justify-between items-center z-50 mix-blend-difference text-white">
           <div className="flex items-center gap-2">
-            <span className="font-bold tracking-tighter text-xl">ioskon.sahu.com</span>
+            <span className="font-bold tracking-tighter text-xl">F.</span>
           </div>
           <button className="flex flex-col gap-1.5 p-2 hover:opacity-70 transition-opacity group">
              <div className="w-8 h-[2px] bg-white group-hover:w-6 transition-all"></div>
